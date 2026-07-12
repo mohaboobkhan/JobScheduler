@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Built files
+dist/
+build/
+out/
+.next/
+
+# SQLite Database and WAL journals
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Local env files
+.env
+.env*.local
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
